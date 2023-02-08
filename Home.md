@@ -1,3 +1,5 @@
+# NBT Editor Addon Setup
+
 1. Setup a new Fabric mod ([https://fabricmc.net/wiki/tutorial:setup](https://fabricmc.net/wiki/tutorial:setup)) if you don't already have one
 2. Put the dev version of the NBT Editor mod into the `mods` folder (found on the Github release or [Modrinth](https://modrinth.com/mod/nbt-editor/versions) release)
 3. Add the mod to the build path
