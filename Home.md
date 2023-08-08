@@ -1,3 +1,6 @@
+# List of Every Feature
+Refer to this page: [https://github.com/mega12345mega/NBT-Editor/wiki/List-of-Every-Feature](https://github.com/mega12345mega/NBT-Editor/wiki/List-of-Every-Feature)
+
 # NBT Editor Addon Setup
 
 1. Setup a new Fabric mod ([https://fabricmc.net/wiki/tutorial:setup](https://fabricmc.net/wiki/tutorial:setup)) if you don't already have one
