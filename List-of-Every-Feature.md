@@ -2,17 +2,20 @@ Many subtle features of this mod aren't easy to learn about, so here is a comple
 
 * Addons
   * There is an API (refer to other pages of this wiki) that other mods (or your own!) may use
-* Client Chest (/chest, /storage, enderchest icon in bottom left of creative inventory)
+* Client Chest (/clientchest [<page> | <name>], enderchest icon in bottom left of creative inventory)
   * Stores items, allowing you to transfer them between worlds or servers
+  * Pages can be named, allowing them to be quickly accessed via the command
+    * Duplicate page names are not allowed; use Enter to override a page name that already exists
   * Locked slots: Prevents items from being removed, similar to the creative inventory. This is force-enabled while in survival to prevent accidental item deletion
   * Reload: Reloads the page from its file
   * Clear page: Deletes all items on the specific page (there is a confirm dialog first)
   * Corrupted pages:
     * When the mod fails to read a page, the page is renamed to `corrupt_page#_time.nbt`, and a warning is displayed in chat
   * /nbt config
-    * Client chest size
+    * Client chest size:
       * Small (default): Allows for 100 pages, which are all loaded when the game starts
       * Large: Allows for 2,147,483,647 pages. The first 5 are loaded on game start, and the rest are loaded when you navigate to them
+    * Page keybinds: Pick if Page Up or Page Down increases or decreases the page number in the client chest
   * Client chest pages are stored in `<game directory>/nbteditor/client_chest/page#.nbt`, where # is the *0-indexed* page number
 * Containers (/open, Ctrl+Space)
   * Allows you to edit the contents of containers like chests and shulker boxes
@@ -35,6 +38,8 @@ Many subtle features of this mod aren't easy to learn about, so here is a comple
     * Addons can register their own built-in items
   * Skull (/get skull \<username>)
   * Soup (/get soup \<effect> [\<duration>])
+* Integrations
+  * [NBT Autocomplete](https://modrinth.com/mod/nbt-autocomplete): install to receive tag name and general NBT suggestions in the NBT Editor GUIs themselves
 * Item Factories (/itemfactory, Shift+Space)
   * Attributes (/itemfactory attributes)
   * Block states (/itemfactory blockstates)
@@ -64,6 +69,7 @@ Many subtle features of this mod aren't easy to learn about, so here is a comple
     * Import converts the nbt into the current Minecraft version, since the tags were changed in 1.20
   * Unbind skull (/itemfactory unbindskull)
     * Removes the SkullOwner from the skull item, ensuring the texture doesn't change (it shouldn't anyway, since textures are saved on the item)
+  * Unbreakable (/itemfactory unbreakable)
   * Unstackable (/itemfactory unstackable)
 * NBT
   * Config (/nbt config)
@@ -79,9 +85,12 @@ Many subtle features of this mod aren't easy to learn about, so here is a comple
       * Hide format buttons: Refer to the formatted text field section
       * Mac border patch: Remove the scissor border around scrolling GUIs. This causes them to render incorrectly, but "fixes" a worse [issue](https://github.com/mega12345mega/NBT-Editor/issues/6) with Macs
       * Hide keybinds: Hide keybind hints that appear on item tooltips and in the top right of some GUIs
+      * Page keybinds: Refer to the client chest section
+      * Item size: Show the size of items in bytes/kb/mb/gb/auto, with uncompressed and compressed variations, when hovering over them
       * Key scale: Refer to the nbt editor section
       * Notify updates: Toggle the update available notification when the game starts up
     * Functional
+      * Aliases: Make aliases for commands. Includes a button to add the default "extreme aliases", which are one or two character aliases for every command
       * Group shortcuts: Make shortcuts to commands. For example, you could shortcut `/get hdb`, which will create the command `/hdb`
       * Client chest size: Refer to the client chest section
       * Air editable: Refer to the nbt editor section
@@ -97,8 +106,11 @@ Many subtle features of this mod aren't easy to learn about, so here is a comple
     * The path field is non-standard; it uses a slash between every key (so instead of `display.Lore[0]`, you will see `display/Lore/0`)
     * The expand button shows a multi-line text field to make editing large values much easier
       * Clicking this while no tag is selected expands the entire compound or list you are currently viewing
+      * If NBT Autocomplete is installed, use alt to allow the arrow keys to navigate up & down in the suggestions dropdown rather than changing lines
     * You can open a `String` if it parses as valid SNBT
     * Dragging a `.nbt` file onto the editor will import it
+    * Use Delete and Backspace to delete a selected tag
+    * Use Enter to navigate to the parent tag
     * /nbt config
       * Air editable: Allows you to "edit" air. This lets you open empty slots, which you could then turn into an item via the type field. Be careful with important items
       * Allow single quotes: Allow saving single quotes around opened SNBT keys and values (can cause issues with the JSON text format)
@@ -121,7 +133,7 @@ Many subtle features of this mod aren't easy to learn about, so here is a comple
     * Ctrl+D: Strikethrough
     * Ctrl+K: Obfuscate
     * Ctrl+\\: Reset
-    * Ctrl+Shift+C: Custom color
+    * Ctrl+Shift+C: Custom color - includes an HSV color picker
     * Ctrl+Shift+E: Click & hover events
     * /nbt config
       * Hide format buttons: Hide the formatting buttons, which may allow the colors to expand out instead of being a dropdown
