@@ -30,7 +30,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Allows you to open blocks & entities
 * Get commands (/get)
   * Credits (/get credits)
-  * HDB (/get hdb [search \<query> | tagsearch \<query> | id \<id> [\<amount>] | all (category \<category> | search \<query>) | update])
+  * HDB (/get hdb [search \<query> | tagsearch \<query> | id \<id> [\<amount>] | all (\<category> | search \<query>) | update])
     * Shows a client side, fabric port of the [HeadDB](https://www.spigotmc.org/resources/headdb.84967/) plugin
     * The features are not kept up to date with the plugin; the code was simply used as a base (however new heads should continue appearing)
   * Help (/get help [nbteditor | clientchest | itemfactories | textformat])
