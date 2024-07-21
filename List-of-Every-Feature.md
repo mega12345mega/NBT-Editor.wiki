@@ -169,7 +169,11 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * French (fr_fr) by Darukshock
 * Other
   * Apply enchantment books: Ctrl+Click enchantment books onto an item or an item onto an enchantment book to apply it in the inventory
+  * Multi-line text fields
+    * Ctrl+F: Find & Replace
+      * Checkbox for RegEx
   * Formatted text fields
+    * A type of multi-line text field
     * Ctrl+B: Bold
     * Ctrl+I: Italic
     * Ctrl+U: Underline
