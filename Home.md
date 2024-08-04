@@ -4,6 +4,9 @@ Refer to this page: [https://github.com/mega12345mega/NBT-Editor/wiki/List-of-Ev
 # Discord Server
 Invite link: [https://discord.gg/PzeYTbEZjn](https://discord.gg/PzeYTbEZjn)
 
+# Updating the Client Chest
+Refer to this page: [https://github.com/mega12345mega/NBT-Editor/wiki/Updating-the-Client-Chest](https://github.com/mega12345mega/NBT-Editor/wiki/Updating-the-Client-Chest)
+
 # NBT Editor Addon Setup
 
 1. Setup a new Fabric mod ([https://fabricmc.net/wiki/tutorial:setup](https://fabricmc.net/wiki/tutorial:setup)) if you don't already have one
