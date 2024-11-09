@@ -11,19 +11,19 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Locked slots: Prevents items from being removed, similar to the creative inventory. This is force-enabled while in survival to prevent accidental item deletion
   * Reload: Reloads the page from its file
   * Clear page: Deletes all items on the specific page (there is a confirm dialog first)
+  * Outdated pages: Refer to [Updating the Client Chest](https://github.com/mega12345mega/NBT-Editor/wiki/Updating-the-Client-Chest)
   * Corrupted pages:
     * When the mod fails to read a page, the page is renamed to `corrupt_page#_time.nbt`, and a warning is displayed in chat
   * /nbt config
     * Client Chest Size:
       * Small (default): Allows for 100 pages, which are all loaded when the game starts
       * Large: Allows for 2,147,483,647 pages. The first 5 are loaded on game start, and the rest are loaded when you navigate to them
-    * Page Keybinds: Pick if Page Up or Page Down increases or decreases the page number in the client chest
   * Client chest pages are stored in `<game directory>/nbteditor/client_chest/page#.nbt`, where # is the *0-indexed* page number
 * Containers (/open, Ctrl+Space)
   * Allows you to edit the contents of containers like chests and shulker boxes
   * There are no restrictions to what can be in what, so you can nest shulker boxes
   * Spawn eggs are treated as containers for armor (the first 4 slots) and hands (the 5th and 6th slot)
-    * Horses use the first slot for a saddle and the second slot for armor
+    * Horse variations are the saddle (if applicable) followed by armor/carpet (if applicable) followed by chest contents (if applicable)
   * Locked slots: This appears when opening a container within the client chest, and acts the same
   * Server + OP
     * Allows you to open your enderchest (/open echest, unenchanted enderchest icon in the bottom left of the inventory)
@@ -33,7 +33,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * HDB (/get hdb [search \<query> | tagsearch \<query> | id \<id> [\<amount>] | all (\<category> | search \<query>) | update])
     * Shows a client side, fabric port of the [HeadDB](https://www.spigotmc.org/resources/headdb.84967/) plugin
     * The features are not kept up to date with the plugin; the code was simply used as a base (however new heads should continue appearing)
-  * Help (/get help [nbteditor | clientchest | itemfactories | textformat])
+  * Help (/get help [nbteditor | clientchest | open | get | factories | textformat])
   * Item (/get item \<item> [\<count>])
   * Lost item (/get lostitem [history])
     * Without the `history` option, this gives you the last item you may have accidentally deleted by clicking on a locked slot (a message will also appear in chat telling you that you can run /get lostitem)
@@ -82,12 +82,15 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Cursed applies cursed enchantments
     * All applies normally unsupported enchantments (like sharpness on a bow)
     * The level specifies the enchantments' level. This defaults to the max level for the specific enchantment
+  * Max stack size (/factory maxstacksize (default | \<size>))
+    * Only in 1.20.5+
+  * Random UUID (/factory randomuuid [add | remove])
+    * Adds a random UUID to the item
   * Signature (/factory signature (add | remove | edit \<signature>)
     * Appends a custom signature to the item's lore
     * Alias: /factory sign
-  * Signboard (/factory signboard [new \<type> | import]
+  * Signboard (/factory signboard [new \<type>]
     * Signboard is used instead of sign as /factory sign is already used for signatures
-    * Import converts the nbt into the current Minecraft version, since the tags were changed in 1.20
     * Server + OP
       * Allows you to edit placed signs
   * Unbind skull (/factory unbindskull)
@@ -95,7 +98,6 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Server + OP
       * Allows you to unbind placed skulls
   * Unbreakable (/factory unbreakable)
-  * Unstackable (/factory unstackable)
 * NBT
   * Config (/nbt config)
     * Minecraft tweaks
@@ -103,15 +105,16 @@ When the mod is installed on the server, all players with level 2 OP and the mod
       * Tooltip Overflow Fix: Rescale tooltips to fit on the screen, allowing you to see large imported lore images
       * Max Enchant Level Display: Show the max possible enchant level after the level (for example, Sharpness III/V)
       * Arabic Enchant Levels: Use standard numbers instead of roman numerals for enchantments
-      * No Armor Restriction: Allow placing non-wearable items in armor slots
+      * No Slot Restrictions: Allow placing non-wearable items into armor & saddle slots, and shulker boxes into shulker boxes
       * Screenshot Options: Toggle additional buttons after screenshot messages for `[Open Folder]` and `[Delete]`
       * Enchant Glint Fix: Fixes [MC-69683](https://bugs.mojang.com/browse/MC-69683)
     * GUIs
+      * Additional Tabs Position: Move the client chest & ender chest tabs to different areas of the screen
       * Scroll Speed: Increase the scroll distance per wheel movement
       * Hide Format Buttons: Refer to the formatted text field section
       * Mac Border Patch: Remove the scissor border around scrolling GUIs. This causes them to render incorrectly, but "fixes" a worse [issue](https://github.com/mega12345mega/NBT-Editor/issues/6) with Macs
       * Hide Keybinds: Hide keybind hints that appear on item tooltips and in the top right of some GUIs
-      * Page Keybinds: Refer to the client chest section
+      * Page Keybinds: Pick if Page Up or Page Down increases or decreases the page number in the client chest and book editor
       * Item Size: Show the size of items in bytes/kb/mb/gb/auto, with uncompressed and compressed variations, when hovering over them
       * Key Scale: Refer to the nbt editor section
       * Notify Updates: Toggle the update available notification when the game starts up
@@ -167,6 +170,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Polish (pl_pl) by Xantrisse
   * Russian (ru_ru) by TheFaceJD
   * French (fr_fr) by Darukshock
+  * Hebrew (he_il) by inon13
 * Other
   * Apply enchantment books: Ctrl+Click enchantment books onto an item or an item onto an enchantment book to apply it in the inventory
   * Multi-line text fields
