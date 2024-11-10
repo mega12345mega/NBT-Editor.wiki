@@ -22,6 +22,7 @@ Scroll down to the last commit, and then:
 
 ![image](https://github.com/user-attachments/assets/cc6ae268-5fbb-4cd2-839d-33730fc37d79)
 ***
+### You must be logged in to GitHub for some reason to be able to download the file
 ![image](https://github.com/user-attachments/assets/1e38f3d8-5495-4cb6-b234-d56eb82a663d)
 
 # Step 3: Extract `.jar`
