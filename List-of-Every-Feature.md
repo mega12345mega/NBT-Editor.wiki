@@ -14,6 +14,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Outdated pages: Refer to [Updating the Client Chest](https://github.com/mega12345mega/NBT-Editor/wiki/Updating-the-Client-Chest)
   * Corrupted pages:
     * When the mod fails to read a page, the page is renamed to `corrupt_page#_time.nbt`, and a warning is displayed in chat
+  * Data packs: Items that refer to special additions from a data pack (eg. a custom enchantment) can be saved. When in a world without the special additions, the slot will be locked and highlighted red
   * /nbt config
     * Client Chest Size:
       * Small (default): Allows for 100 pages, which are all loaded when the game starts
@@ -25,6 +26,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Spawn eggs are treated as containers for armor (the first 4 slots) and hands (the 5th and 6th slot)
     * Horse variations are the saddle (if applicable) followed by armor/carpet (if applicable) followed by chest contents (if applicable)
   * Locked slots: This appears when opening a container within the client chest, and acts the same
+    * Slots that are past the container's slot limit (eg. 6-27 for a hopper) are always locked, and are highlighted red
   * Server + OP
     * Allows you to open your enderchest (/open echest, unenchanted enderchest icon in the bottom left of the inventory)
     * Allows you to open blocks & entities
@@ -166,13 +168,16 @@ When the mod is installed on the server, all players with level 2 OP and the mod
       * Blocks & Entities: Drag `.nbt` files just like items
   * New (/nbt new \<item>)
 * Translations
-  * Simplified Chinese (zh_cn) by hyplant
+  * Simplified Chinese (zh_cn) by hyplant & Clexus
   * Polish (pl_pl) by Xantrisse
   * Russian (ru_ru) by TheFaceJD
   * French (fr_fr) by Darukshock
-  * Hebrew (he_il) by inon13
+  * Hebrew (he_il) by inon13 & RedVortexDev
+  * Czech (cs_cz) by Kulihrasek1101
+  * Traditional Chinese (zh_tw) by dirtTW
 * Other
   * Apply enchantment books: Ctrl+Click enchantment books onto an item or an item onto an enchantment book to apply it in the inventory
+  * Delete items: Use Delete to delete items, including items in locked slots (the item will get added to `/get lostitem history`)
   * Multi-line text fields
     * Ctrl+F: Find & Replace
       * Checkbox for RegEx
