@@ -1,5 +1,7 @@
 Refer to [https://minecraft.wiki/w/Data_version](https://minecraft.wiki/w/Data_version) for context.
 
+When updating into 1.20.5 & 1.20.6, a warning will be displayed due to bugs from Minecraft's data updating system. Proceeding may change some items unexpectedly.
+
 # Updating from v2.0.1+
 Ignore the left column and the Data Version field - all client chest pages saved after v2.0.1 include a `DataVersion` tag. You just need to click either `Update Page` or `Update All Pages`.
 
