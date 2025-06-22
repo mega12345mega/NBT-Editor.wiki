@@ -114,7 +114,6 @@ When the mod is installed on the server, all players with level 2 OP and the mod
       * Additional Tabs Position: Move the client chest & ender chest tabs to different areas of the screen
       * Scroll Speed: Increase the scroll distance per wheel movement
       * Hide Format Buttons: Refer to the formatted text field section
-      * Mac Border Patch: Remove the scissor border around scrolling GUIs. This causes them to render incorrectly, but "fixes" a worse [issue](https://github.com/mega12345mega/NBT-Editor/issues/6) with Macs
       * Hide Keybinds: Hide keybind hints that appear on item tooltips and in the top right of some GUIs
       * Page Keybinds: Pick if Page Up or Page Down increases or decreases the page number in the client chest and book editor
       * Item Size: Show the size of items in bytes/kb/mb/gb/auto, with uncompressed and compressed variations, when hovering over them
