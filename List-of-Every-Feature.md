@@ -40,7 +40,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Lost item (/get lostitem [history])
     * Without the `history` option, this gives you the last item you may have accidentally deleted by clicking on a locked slot (a message will also appear in chat telling you that you can run /get lostitem)
     * The `history` option shows a double chest of the last items that have been on your cursor (an item is on your cursor when you click it, usually to move to a different slot)
-  * Potion (/get potion (potion | splash | lingering) \<effects>)
+  * Potion (/get potion (normal | splash | lingering) \<effects>)
   * Preset (/get preset \<item>)
     * Gives built-in items (currently there is only a `colorcodes` book)
     * Addons can register their own built-in items
