@@ -57,7 +57,7 @@
       <td>Chiseled Bookshelf</td>
       <td>✓</td>
       <td>✓</td>
-      <td>1.20+</td>
+      <td>1.20+<br>Automatically updates the block states</td>
     </tr>
     <tr>
       <td>Crafter</td>
@@ -139,7 +139,7 @@
       <td>Horse<br>Skeleton Horse<br>Zombie Horse<br>Camel<br>Donkey<br>Mule<br>Llama<br>Trader Llama</td>
       <td></td>
       <td>✓</td>
-      <td>Camel: 1.20+</td>
+      <td>Camel: 1.20+<br>Automatically updates the tags <code>ChestedHorse</code> and <code>Strength</code> as applicable</td>
     </tr>
     <tr>
       <td>Item Frame</td>
