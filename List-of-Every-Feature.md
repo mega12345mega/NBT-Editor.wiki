@@ -22,6 +22,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
   * Client chest pages are stored in `<game directory>/nbteditor/client_chest/page#.nbt`, where # is the *0-indexed* page number
 * Containers (/open, Ctrl+Space)
   * Allows you to edit the contents of containers like chests and shulker boxes
+  * Refer to [List of Containers](https://github.com/mega12345mega/NBT-Editor/wiki/List-of-Containers) to see all of the supported containers
   * There are no restrictions to what can be in what, so you can nest shulker boxes
   * Spawn eggs are treated as containers for armor (the first 4 slots) and hands (the 5th and 6th slot)
     * Horse variations are the saddle (if applicable) followed by armor/carpet (if applicable) followed by chest contents (if applicable)
