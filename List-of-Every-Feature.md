@@ -4,7 +4,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
 
 * Addons
   * There is an API (refer to other pages of this wiki) that other mods (or your own!) may use
-* Client Chest (/clientchest [\<page> | \<name>], enchanted enderchest icon in the bottom left of the creative inventory)
+* Client chest (/clientchest [\<page> | \<name>], enchanted enderchest icon in the bottom left of the creative inventory)
   * Stores items, allowing you to transfer them between worlds or servers
   * Pages can be named, allowing them to be quickly accessed via the command
     * Duplicate page names are not allowed; use Enter to override a page name that already exists
@@ -76,8 +76,6 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Server + OP
       * Allows you to edit the name of blocks and entities
       * Has a toggle for CustomNameVisible on entities
-    * /nbt config
-      * JSON Text: Use json instead of the custom text format for the `/factory display name` and `/factory display lore` commands
   * Enchantments (/factory enchantments)
   * Max (/factory max [cursed] [all] [\<level>])
     * Give lots of enchantments to an item at once
@@ -100,6 +98,22 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Server + OP
       * Allows you to unbind placed skulls
   * Unbreakable (/factory unbreakable)
+* Fancy text
+  * A custom text format to make typing out complicated formatted text easier
+  * Use `&` for color codes and other formatting (ex. `&cRed`, `&nUnderlined`) (see [Minecraft Wiki/Formatting codes](https://minecraft.wiki/w/Formatting_codes))
+  * Use `&_` for shadow color in 1.21.4+ (ex. `&_cRed shadow`)
+    * Colors are darkened so that `&c&_c` looks the same as `&c`
+  * Use `#RRGGBB;` for custom colors (ex. `&#FFAA00;Gold`, `&_#FFAA00;Gold shadow`)
+    * Custom colors in the shadow are not darkened so that all shadow colors can be accessed
+  * Use `&r` to reset the format (changing colors doesn't reset other formatting unlike similar systems)
+  * Use `[<event_name>]{<event_value>}(<affected_text>)` for click & hover events (ex. `[run_command]{/say clicked!}(&6Click me!)`)
+    * `[show_text]` event's value is formatted text (ex. `[show_text]{&cRed popup}(Hover over me!)`)
+    * `[show_item]` event's value is a slot id, and will default to the held item (ex. `[show_item](My held item!)`, `[show_item]{39}(My helmet!)`)
+    * `[show_entity]` event's value is a uuid, and will default to the targeted entity, or finally yourself (ex. `[show_entity](Me!)`, `[show_entity]{f4665e4d-e5f7-4bd4-aa6b-a445bbfca2f9}(Pig!)`)
+  * Use `[insertion]{<value>}(<affected_text>)` for the insertion "shift click event" (ex. `[insertion]{Inserted text}(Shift click me!)`)
+  * Use `[font]{<name>}(<affected_text>)` for fonts (ex. `[font]{minecraft:alt}(Enchanting table language!)`)
+  * /nbt config
+    * JSON Text: Use json instead of this custom text format for commands like `/factory display name`
 * NBT
   * Config (/nbt config)
     * Minecraft tweaks
@@ -128,7 +142,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
       * Air Editable: Refer to the nbt editor section
       * Special Numbers: Refer to the nbt editor section
       * Block Updates: Refer to the nbt editor section
-      * JSON Text: Refer to the `/factory display` section
+      * JSON Text: Refer to the fancy text section
       * Allow Single Quotes: Refer to the nbt editor section
   * Editor (/nbt, Space)
     * The editor shows one compound or list at a time; double click on something to navigate into it, similar to file explorer
@@ -167,13 +181,13 @@ When the mod is installed on the server, all players with level 2 OP and the mod
       * Blocks & Entities: Drag `.nbt` files just like items
   * New (/nbt new \<item>)
 * Translations
-  * Simplified Chinese (zh_cn) by hyplant & Clexus
-  * Polish (pl_pl) by Xantrisse
+  * Simplified Chinese (zh_cn) by hyplant, Clexus, & GTedd
+  * Polish (pl_pl) by Xantrisse & papa_louie09
   * Russian (ru_ru) by TheFaceJD
   * French (fr_fr) by Darukshock
   * Hebrew (he_il) by inon13 & RedVortexDev
   * Czech (cs_cz) by Kulihrasek1101
-  * Traditional Chinese (zh_tw) by dirtTW
+  * Traditional Chinese (zh_tw) by dirtTW & GTedd
 * Other
   * Apply enchantment books: Ctrl+Click enchantment books onto an item or an item onto an enchantment book to apply it in the inventory
   * Delete items: Use Delete to delete items, including items in locked slots (the item will get added to `/get lostitem history`)
@@ -182,6 +196,7 @@ When the mod is installed on the server, all players with level 2 OP and the mod
       * Checkbox for RegEx
   * Formatted text fields
     * A type of multi-line text field
+    * Alt: Set shadow color rather than the main color (1.21.4+)
     * Ctrl+B: Bold
     * Ctrl+I: Italic
     * Ctrl+U: Underline
@@ -189,7 +204,10 @@ When the mod is installed on the server, all players with level 2 OP and the mod
     * Ctrl+K: Obfuscate
     * Ctrl+\\: Reset
     * Ctrl+Shift+C: Custom color - includes an HSV color picker
+      * Ctrl+Alt+Shift+C: Custom shadow color
     * Ctrl+Shift+E: Click & hover events
+    * Ctrl+Shift+I: Insertion
+    * Ctrl+Shift+F: Font
     * /nbt config
       * Hide Format Buttons: Hide the formatting buttons, which may allow the colors to expand out instead of being a dropdown
   * Some crash messages get an additional stack trace
