@@ -17,7 +17,7 @@
       <td>Bundles (Normal & Colored)</td>
       <td>✓</td>
       <td></td>
-      <td></td>
+      <td>Colored Bundles: 1.21.2+</td>
     </tr>
     <tr>
       <td>Spawn Egg</td>
